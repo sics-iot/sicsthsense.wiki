@@ -19,5 +19,18 @@ This Wiki also contains a breakdown of the [[codebase]]
 There should now be an HTTP server running on port 8080. Visiting this with a web browser should confirm it.
 From here you may authenticate using OpenID or a username/password combination.
 
+# Interacting with the engine
+
 All entities in the SicsthSense system follow a RESTful resource orientated architecture. For example user 1 may be accessed from the URL:
-`http://HOST:8080/users/1`
+`http://HOSTNAME:8080/users/1`
+
+The engine will then return a JSON representation of the user.
+
+Similarly, that users resources can be listed via the the URL:
+`http://HOSTNAME:8080/users/1/resources`
+or individual resources by appending their resource ID:
+`http://HOSTNAME:8080/users/1/resources/999`
+
+If the resource is owned by you, it is possible to modify the representation stored on the server by PUTing a new JSON representation of that resource. Alternatively a new resource may be created by POSTing a JSON representation of the new resource.
+
+
