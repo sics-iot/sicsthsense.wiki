@@ -15,3 +15,9 @@ To run this server:
 `$ ./runJar.sh`
 
 This Wiki also contains a breakdown of the [[codebase]]
+
+There should now be an HTTP server running on port 8080. Visiting this with a web browser should confirm it.
+From here you may authenticate using OpenID or a username/password combination.
+
+All entities in the SicsthSense system follow a RESTful resource orientated architecture. For example user 1 may be accessed from the URL:
+`http://HOST:8080/users/1`
