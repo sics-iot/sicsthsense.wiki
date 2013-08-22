@@ -7,5 +7,7 @@ The build system is maven, allowing automatic dependency management for all of t
 To build the engine simply:
 $ mvn package
 
+This will create the server in a self-contained .jar file sicsthsense/engine/target/engine-1.0-SNAPSHOT-shaded.jar
+
 To run this server:
 $ ./runJar.sh
