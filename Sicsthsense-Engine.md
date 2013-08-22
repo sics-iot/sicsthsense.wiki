@@ -13,3 +13,5 @@ This will create the server in a self-contained .jar file _sicsthsense/engine/ta
 To run this server:
 
 `$ ./runJar.sh`
+
+There is also a breakdown of the [[codebase]]
