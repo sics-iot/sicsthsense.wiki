@@ -24,6 +24,8 @@ From here you may authenticate using OpenID or a username/password combination.
 All entities in the SicsthSense system follow a RESTful resource orientated architecture. For example user 1 may be accessed from the URL:
 `http://HOSTNAME:8080/users/1`
 
+[[SicsthSenseResource.png]]
+
 The engine will then return a JSON representation of the user.
 
 Similarly, that users resources can be listed via the the URL:
