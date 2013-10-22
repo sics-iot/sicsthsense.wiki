@@ -49,5 +49,8 @@ or individual resources by appending their resource ID:
 `http://HOSTNAME:8080/users/1/resources/999`
 
 A new resource can be added by POSTing a JSON representation of a resource to the URL: `http://HOSTNAME:8080/users/1/resources`, whereas they can be deleted by performing an HTTP DELETE request to their relevant URL: `http://HOSTNAME:8080/users/1/resources/999`
+It is possible to modify the representation stored on the server by PUTing a new JSON representation of that resource. Alternatively a new resource may be created by POSTing a JSON representation of the new resource.
 
-If the resource is owned by you, it is possible to modify the representation stored on the server by PUTing a new JSON representation of that resource. Alternatively a new resource may be created by POSTing a JSON representation of the new resource.
+Resources contain **Parsers** that make sense of data and output **Streams** of data points. The parsers can simply be a JSON field path, allowing a given JSON field to be parsed as a datapoint from the incoming data and then stored in SicsthSense.
+
+Data enters the system via SicsthSense receiving a **POST** or by it performing a **Poll**. Poll events can be scheduled by configuring the Resource. Simply specify the fields **polling_url*** and **polling_period**, SicsthSense will then perform an HTTP GET on that _url_ every _period_ seconds
