@@ -11,7 +11,7 @@ Download the code:
 
 `git clone https://github.com/sics-iot/sicsthsense.git`
 
-In the downloaded `sicsthense` directory, use [maven](http://maven.apache.org/) to build it:
+In the downloaded `sicsthense` directory, use [Maven](http://maven.apache.org/) (allowing automatic dependency management for the 3rd party libraries) to build it:
 
 `mvn package`
 
@@ -23,21 +23,13 @@ Run the packaged .jar file:
 
 Now you have the SicsthSense up and running!
 
+Technology
+--
+
 The Engine is a Java implementation of a [RESTful](http://en.wikipedia.org/wiki/Representational_state_transfer) [HTTP](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) server representing the SicsthSense cloud presence.
 
 It uses [DropWizard](http://dropwizard.codahale.com/), which is a distribution of popular Java frameworks ([Jetty](http://www.eclipse.org/jetty/),[Jersey](http://jersey.java.net), [Jackson](http://jackson.codehaus.org/), [JDBI](http://www.jdbi.org/), [slf4j](http://www.slf4j.org/), etc.). Other external libraries used include: [Atmosphere](http://async-io.org/) (for websockets). A [MySQL](http://www.mysql.com/) server is required for the data storage.
 
-The build system is [Maven](http://maven.apache.org/), allowing automatic dependency management for all of the included 3rd party libraries.
-
-To build the engine from the _/engine_ directory simply:
-
-`$ mvn package`
-
-This will create the server in a self-contained .jar file _/engine/target/engine-1.0-SNAPSHOT-shaded.jar_
-
-To run this server:
-
-`$ ./runJar.sh`
 
 This Wiki also contains a breakdown of the [[codebase]]
 
@@ -59,4 +51,3 @@ or individual resources by appending their resource ID:
 `http://HOSTNAME:8080/users/1/resources/999`
 
 If the resource is owned by you, it is possible to modify the representation stored on the server by PUTing a new JSON representation of that resource. Alternatively a new resource may be created by POSTing a JSON representation of the new resource.
-
