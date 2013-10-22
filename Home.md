@@ -32,7 +32,7 @@ Technology
 
 The Engine is a Java implementation of a [RESTful](http://en.wikipedia.org/wiki/Representational_state_transfer) [HTTP](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) server representing the SicsthSense cloud presence.
 
-It uses [DropWizard](http://dropwizard.codahale.com/), which is a distribution of popular Java frameworks ([Jetty](http://www.eclipse.org/jetty/),[Jersey](http://jersey.java.net), [Jackson](http://jackson.codehaus.org/), [JDBI](http://www.jdbi.org/), [slf4j](http://www.slf4j.org/), etc.). Other external libraries used include: [Atmosphere](http://async-io.org/) (for websockets). A [MySQL](http://www.mysql.com/) server is required for the data storage.
+It uses [DropWizard](http://dropwizard.codahale.com/), which is a distribution of popular Java frameworks ([Jetty](http://www.eclipse.org/jetty/),[Jersey](http://jersey.java.net), [Jackson](http://jackson.codehaus.org/), [JDBI](http://www.jdbi.org/), [slf4j](http://www.slf4j.org/), etc.). Other external libraries used include: [Atmosphere](http://async-io.org/) (for websockets). And a [MySQL](http://www.mysql.com/) server for the data storage.
 
 
 
