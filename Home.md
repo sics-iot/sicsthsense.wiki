@@ -1,7 +1,7 @@
 Welcome to the SicsthSense wiki!
 ----
 
-This contains introductory documentation on the [[SicsthSense Engine]]. Here you can find details on how to [[install|ins]], interact with and modify the code of SicsthSense.
+This contains introductory documentation on the [[SicsthSense Engine]]. Here you can find details on how to [[install]], interact with and modify the code of SicsthSense.
 
 The code is all released under the [Modified BSD License](http://en.wikipedia.org/wiki/BSD_licenses#3-clause_license_.28.22Revised_BSD_License.22.2C_.22New_BSD_License.22.2C_or_.22Modified_BSD_License.22.29), so feel free to fork and modify.
 
