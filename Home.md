@@ -21,6 +21,11 @@ Run the packaged .jar file:
 `runJar.sh` or `java -jar target/engine-*-SNAPSHOT.jar server 6sense.yml`
 
 Now you have the SicsthSense up and running!
+There should be an HTTP server running on port 8080. Visiting this with a web browser should confirm it.
+From here you may authenticate using OpenID or a username/password combination.
+
+This Wiki also contains a breakdown of the [[codebase]]
+
 
 Technology
 --
@@ -30,10 +35,6 @@ The Engine is a Java implementation of a [RESTful](http://en.wikipedia.org/wiki/
 It uses [DropWizard](http://dropwizard.codahale.com/), which is a distribution of popular Java frameworks ([Jetty](http://www.eclipse.org/jetty/),[Jersey](http://jersey.java.net), [Jackson](http://jackson.codehaus.org/), [JDBI](http://www.jdbi.org/), [slf4j](http://www.slf4j.org/), etc.). Other external libraries used include: [Atmosphere](http://async-io.org/) (for websockets). A [MySQL](http://www.mysql.com/) server is required for the data storage.
 
 
-This Wiki also contains a breakdown of the [[codebase]]
-
-There should now be an HTTP server running on port 8080. Visiting this with a web browser should confirm it.
-From here you may authenticate using OpenID or a username/password combination.
 
 Interacting with the engine
 --
