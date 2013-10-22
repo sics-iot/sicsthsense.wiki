@@ -36,7 +36,8 @@ This Wiki also contains a breakdown of the [[codebase]]
 There should now be an HTTP server running on port 8080. Visiting this with a web browser should confirm it.
 From here you may authenticate using OpenID or a username/password combination.
 
-# Interacting with the engine
+Interacting with the engine
+--
 
 ![Resource](https://f.cloud.github.com/assets/4448829/1121442/51157770-1ac1-11e3-91d5-defe228d6768.png)
 
