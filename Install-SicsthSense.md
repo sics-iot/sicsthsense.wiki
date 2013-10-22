@@ -1,7 +1,7 @@
 Download the code:
 `git clone https://github.com/sics-iot/sicsthsense.git`
 
-In the downloaded sicsthense directory, use maven to build it:
+In the downloaded `sicsthense` directory, use maven to build it:
 `mvn package`
 
 Run the packaged .jar file:
