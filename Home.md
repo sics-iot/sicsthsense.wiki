@@ -38,16 +38,16 @@ From here you may authenticate using OpenID or a username/password combination.
 
 # Interacting with the engine
 
-All entities in the SicsthSense system follow a RESTful resource orientated architecture. For example user 1 may be accessed from the URL:
-`http://HOSTNAME:8080/users/1`
-
 ![Resource](https://f.cloud.github.com/assets/4448829/1121442/51157770-1ac1-11e3-91d5-defe228d6768.png)
 
+All entities in the SicsthSense system follow a RESTful resource orientated architecture. For example user 1 may be accessed from the URL: `http://HOSTNAME:8080/users/1`
 The engine will then return a JSON representation of the user.
 
-Similarly, that users resources can be listed via the the URL:
+Similarly, that user's resources can be listed via GETing the URL:
 `http://HOSTNAME:8080/users/1/resources`
 or individual resources by appending their resource ID:
 `http://HOSTNAME:8080/users/1/resources/999`
+
+A new resource can be added by POSTing a JSON representation of a resource to the URL: `http://HOSTNAME:8080/users/1/resources`, whereas they can be deleted by performing an HTTP DELETE request to their relevant URL: `http://HOSTNAME:8080/users/1/resources/999`
 
 If the resource is owned by you, it is possible to modify the representation stored on the server by PUTing a new JSON representation of that resource. Alternatively a new resource may be created by POSTing a JSON representation of the new resource.
