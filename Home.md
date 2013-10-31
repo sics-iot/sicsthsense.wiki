@@ -20,7 +20,7 @@ To build the SicsthSense Engine, change into the `sicsthsense/engine` directory,
 
 There must be an SQL server for storage, we recommend [MySQL](http://mysql.com), the database initialisation can be easily performed by applying the _buildDB.sql_ file: `cat buildDB.sql | mysql -u root -p`.
 
-Run the packaged .jar file:
+Run the packaged .jar file in the `engine` directory:
 
 `$ runJar.sh` or `$ java -jar target/engine-*-SNAPSHOT.jar server 6sense.yml`
 
