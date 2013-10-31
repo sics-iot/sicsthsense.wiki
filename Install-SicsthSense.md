@@ -1,11 +1,18 @@
 Download the code:
-`git clone https://github.com/sics-iot/sicsthsense.git`
 
-In the downloaded `sicsthsense` directory, use [maven](http://maven.apache.org/) to build it:
+`$ git clone https://github.com/sics-iot/sicsthsense.git`
 
-`mvn package`
+There must be an SQL server running locally, we recommend [MySQL](http://mysql.com).
+In the downloaded `sicsthsense` directory, you should run the INSTALL script to initialise the database and place config files in the correct place:
 
-There must be an SQL server running locally, we recommend [MySQL](http://mysql.com), the database initialisation can be easily performed by applying the `buildDB.sql` file: `cat buildDB.sql | mysql -u root -p`.
+`$ sh INSTALL.sh`
+
+Alternatively, the database initialisation can be easily performed by applying the `buildDB.sql` file: `cat buildDB.sql | mysql -u root -p`.
+
+To build the SicsthSense Engine, change into the `sicsthsense/engine` directory, use [Maven](http://maven.apache.org/) (allowing automatic dependency management for the 3rd party libraries) to build it:
+
+`$ mvn package`
+
 
 Run the packaged .jar file:
 
