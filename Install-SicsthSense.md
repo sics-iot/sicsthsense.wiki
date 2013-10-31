@@ -10,7 +10,9 @@ In the downloaded `sicsthsense` directory, you should run the `INSTALL.sh` scrip
 
 `$ sh INSTALL.sh`
 
-Alternatively, the database initialisation can be easily performed by applying the `buildDB.sql` file: `cat buildDB.sql | mysql -u root -p`.
+Alternatively, the database initialisation can be easily performed by applying the `buildDB.sql` file: 
+
+`$ cat buildDB.sql | mysql -u root -p`.
 
 Configuration
 --
