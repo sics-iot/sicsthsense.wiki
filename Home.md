@@ -14,7 +14,7 @@ In the downloaded `sicsthsense` directory, you should run the INSTALL script to 
 
 `INSTALL.sh`
 
-Then, use [Maven](http://maven.apache.org/) (allowing automatic dependency management for the 3rd party libraries) to build it:
+To build the SicsthSense Engine, change into the `sicsthsense/engine` directory, use [Maven](http://maven.apache.org/) (allowing automatic dependency management for the 3rd party libraries) to build it:
 
 `mvn package`
 
