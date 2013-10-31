@@ -15,7 +15,8 @@ Alternatively, the database initialisation can be easily performed by applying t
 Configuration
 --
 
-To give the website interface the correct configuration options copy `web/conf/application.conf.default` to `web/conf/application.conf` used for the database password. The default database user is called _sicsthsense_ and the default password is _sicsdev_. These should be changed for any production environment.
+To give the website interface the correct configuration options copy `web/conf/application.conf.default` to `web/conf/application.conf` used for the database password. This action is performed by the `INSTALL.sh` script.
+The default database user is called _sicsthsense_ and the default password is _sicsdev_. These should be changed for any production environment.
 
 The engine also needs the database configuration, this is written in the `engine/6sense.yml` file.
 
