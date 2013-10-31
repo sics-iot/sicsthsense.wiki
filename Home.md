@@ -10,7 +10,11 @@ Download the code:
 
 `git clone https://github.com/sics-iot/sicsthsense.git`
 
-In the downloaded `sicsthsense` directory, use [Maven](http://maven.apache.org/) (allowing automatic dependency management for the 3rd party libraries) to build it:
+In the downloaded `sicsthsense` directory, you should run the INSTALL script to initialise the database and place config files in the correct place:
+
+`INSTALL.sh`
+
+Then, use [Maven](http://maven.apache.org/) (allowing automatic dependency management for the 3rd party libraries) to build it:
 
 `mvn package`
 
