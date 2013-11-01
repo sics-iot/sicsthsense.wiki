@@ -8,7 +8,7 @@ Database
 There must be an SQL server running locally, we recommend [MySQL](http://mysql.com).
 In the downloaded `sicsthsense` directory, you should run the `INSTALL.sh` script to initialise the database and place config files in the correct place:
 
-`$ sh INSTALL.sh`
+`$ ./INSTALL.sh`
 
 Alternatively, the database initialisation can be easily performed by applying the `buildDB.sql` file: 
 
@@ -33,6 +33,6 @@ To build the SicsthSense Engine, change into the `sicsthsense/engine` directory,
 
 Run the packaged .jar file:
 
-`./runJar.sh` or `java -jar target/engine-*-SNAPSHOT.jar server 6sense.yml`
+`./run.sh` or `java -jar target/engine-*-SNAPSHOT.jar server 6sense.yml`
 
 Now you have the SicsthSense up and running!
