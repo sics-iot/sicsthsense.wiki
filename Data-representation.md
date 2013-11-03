@@ -1,6 +1,6 @@
 User
 
-{
+<pre>{
         "id":1,
         "openIDIdentifier":null,
         "authorities":[],
@@ -21,7 +21,7 @@ User
         "resources":[
                 ...
         ]
-}
+}</pre>
 
 
 Resource
