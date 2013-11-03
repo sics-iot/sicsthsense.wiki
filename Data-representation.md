@@ -25,7 +25,7 @@ User
 
 
 Resource
-{
+`{
         "id":2,
         "owner_id":1,
         "parent_id":-1,
@@ -38,11 +38,11 @@ Resource
         "polling_period":0,
         "version":"1.0",
         "secret_key":"32795d7d-b875-4aff-94b3-1a32f40f1015",
-}
+}`
 
 
 Stream
-{
+`{
         "id":3,
         "owner_id":1,
         "resource_id":13,
@@ -57,7 +57,7 @@ Stream
         "history_size":0,
         "last_updated":0,
         "secret_key":"8fbefad4-602c-4ce2-aecf-5f6ce16d2f3a",
-}
+}`
 
 Parser
 {
