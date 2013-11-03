@@ -46,7 +46,8 @@ Interacting with the engine
 ![Resource](https://f.cloud.github.com/assets/4448829/1121442/51157770-1ac1-11e3-91d5-defe228d6768.png)
 
 All entities in the SicsthSense system follow a RESTful resource orientated architecture. For example user 1 may be accessed from the URL: `http://HOSTNAME:8080/users/1`
-The engine will then return a JSON representation of the user.
+The engine will then return a JSON representation of the user.  (
+Full details of the [[Data representation]].
 
 Similarly, that user's resources can be listed via GETing the URL:
 `http://HOSTNAME:8080/users/1/resources`
