@@ -18,7 +18,7 @@ User
         "longitude":18.0,
         "password":null,
         "admin":false,
-        *"token":null,*
+        "token":null,
         "resources":[
                 ...
         ]
@@ -26,12 +26,13 @@ User
 
 
 Resource
-`{
+<pre>{
         "id":2,
         "owner_id":1,
         "parent_id":-1,
         "last_polled":0,
         "last_posted":0
+
         "label":"New resource",
         "description":"",
         "polling_url":null,
@@ -39,14 +40,15 @@ Resource
         "polling_period":0,
         "version":"1.0",
         "secret_key":"32795d7d-b875-4aff-94b3-1a32f40f1015",
-}`
+}</pre>
 
 
 Stream
-`{
+<pre>{
         "id":3,
         "owner_id":1,
         "resource_id":13,
+
         "type":"t",
         "latitude":0.0,
         "longitude":0.0,
@@ -58,10 +60,10 @@ Stream
         "history_size":0,
         "last_updated":0,
         "secret_key":"8fbefad4-602c-4ce2-aecf-5f6ce16d2f3a",
-}`
+}</pre>
 
 Parser
-{
+<pre>{
         "id":3,
         "resource_id":13,
         "stream_id":3,
@@ -72,4 +74,4 @@ Parser
         "data_group":1,
         "time_group":2,
         "number_of_points":1
-}
+}</pre>
