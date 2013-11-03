@@ -1,5 +1,5 @@
 User
-{
+`{
         "id":1,
         "openIDIdentifier":null,
         "authorities":[],
@@ -21,7 +21,7 @@ User
         "resources":[
                 ...
         ]
-}
+}`
 
 
 Resource
