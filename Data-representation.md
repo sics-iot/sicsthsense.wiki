@@ -17,7 +17,7 @@ User
         "longitude":18.0,
         "password":null,
         "admin":false,
-        "token":null,
+        *"token":null,*
         "resources":[
                 ...
         ]
