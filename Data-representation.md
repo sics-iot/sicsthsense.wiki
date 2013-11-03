@@ -31,14 +31,12 @@ Resource
         "parent_id":-1,
         "last_polled":0,
         "last_posted":0
-
         "label":"New resource",
         "description":"",
         "polling_url":null,
         "polling_authentication_key":null,
         "polling_period":0,
         "version":"1.0",
-
         "secret_key":"32795d7d-b875-4aff-94b3-1a32f40f1015",
 }
 
@@ -48,7 +46,6 @@ Stream
         "id":3,
         "owner_id":1,
         "resource_id":13,
-
         "type":"t",
         "latitude":0.0,
         "longitude":0.0,
@@ -57,7 +54,6 @@ Stream
         "public_search":false,
         "frozen":false,
         "version":0
-
         "history_size":0,
         "last_updated":0,
         "secret_key":"8fbefad4-602c-4ce2-aecf-5f6ce16d2f3a",
