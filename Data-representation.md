@@ -6,7 +6,6 @@ User
         "creationDate":1383469440445,
         "lastLogin":1383469440445,
         "openIDDiscoveryInformationMemento":null,
-
         "username":"username@example.com",
         "passwordDigest":null,
         "firstName":"Alice",
