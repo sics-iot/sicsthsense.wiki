@@ -46,7 +46,8 @@ The fields id, owner_id, parent_id, last_polled and last_posted are handled inte
 }</pre>
 
 
-Stream
+A *Stream* is represented by the following JSON structure. Note that there are no required fields, all can be filled in automatically by the system, or be assigned some default values.
+The fields id, owner_id and resource_id are handled internally by the system and are read-only.
 <pre>{
         "id":3,
         "owner_id":1,
@@ -65,7 +66,8 @@ Stream
         "secret_key":"8fbefad4-602c-4ce2-aecf-5f6ce16d2f3a",
 }</pre>
 
-Parser
+A *Parser* is represented by the following JSON structure. Note that there are no required fields, all can be filled in automatically by the system, or be assigned some default values.
+The fields id and resource_id  are handled internally by the system and are read-only.
 <pre>{
         "id":3,
         "resource_id":13,
