@@ -5,10 +5,10 @@ added to the data stream given by *stream_id*.
 The parsing system provide two methods to interpret values from a resource's
 pull/push data payload. First and most straight-forward is JSON parsing, where
 a parser JSON primitive has its complete path stated in a filesystem path
-style. For example, the floating point primitive called "_temperature_"
+style. For example, the floating point primitive called "*temperature*"
 situation at the top level of a JSON string would be referenced as
-"_/temperature_". If the primitive was contained in a JSON associative array
-called "_readings_" it would be called "_/readings/temperature_". Through this
+"*/temperature*". If the primitive was contained in a JSON associative array
+called "_readings_" it would be called "*/readings/temperature*". Through this
 method, many different values can be parsed from a single JSON payload and turned
 into a stream in SicsthSense.
 This can be set in the parser representation through setting the primitive's path
