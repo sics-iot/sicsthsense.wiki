@@ -1,5 +1,4 @@
-A **User** is represented by the following JSON structure. Note that the only required field is _username_, all the r
-est can be filled in automatically by the system, or be assigned some default values.
+A **User** is represented by the following JSON structure. Note that the only required field is _username_, all the rest can be filled in automatically by the system, or be assigned some default values.
 The fields id, creationDate and lastLogin are handled internally by the system and are read-only.
 
 <pre>{
@@ -27,7 +26,9 @@ The fields id, creationDate and lastLogin are handled internally by the system a
 }</pre>
 
 
-Resource
+A *Resource* is represented by the following JSON structure. Note that the only required field is *label*, all the rest can be filled in automatically by the system, or be assigned some default values.
+Also, if you would like the resource to automatically poll a remote URL, the *polling_url* must be set to a valid HTTP URL, and the *polling_period* to a positive non-zero integer representing the period of polling in seconds.
+The fields id, owner_id, parent_id, last_polled and last_posted are handled internally by the system and are read-only.
 <pre>{
         "id":2,
         "owner_id":1,
