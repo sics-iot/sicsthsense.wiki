@@ -26,7 +26,7 @@ The fields id, creationDate and lastLogin are handled internally by the system a
 }</pre>
 
 
-A *Resource* is represented by the following JSON structure. Note that the only required field is *label*, all the rest can be filled in automatically by the system, or be assigned some default values.
+A **Resource** is represented by the following JSON structure. Note that the only required field is *label*, all the rest can be filled in automatically by the system, or be assigned some default values.
 Also, if you would like the resource to automatically poll a remote URL, the *polling_url* must be set to a valid HTTP URL, and the *polling_period* to a positive non-zero integer representing the period of polling in seconds.
 The fields id, owner_id, parent_id, last_polled and last_posted are handled internally by the system and are read-only.
 <pre>{
@@ -46,7 +46,7 @@ The fields id, owner_id, parent_id, last_polled and last_posted are handled inte
 }</pre>
 
 
-A *Stream* is represented by the following JSON structure. Note that there are no required fields, all can be filled in automatically by the system, or be assigned some default values.
+A **Stream** is represented by the following JSON structure. Note that there are no required fields, all can be filled in automatically by the system, or be assigned some default values.
 The fields id, owner_id and resource_id are handled internally by the system and are read-only.
 <pre>{
         "id":3,
@@ -63,10 +63,10 @@ The fields id, owner_id and resource_id are handled internally by the system and
         "version":0
         "history_size":0,
         "last_updated":0,
-        "secret_key":"8fbefad4-602c-4ce2-aecf-5f6ce16d2f3a",
+        "secret_key":"8fbefad4-602c-4ce2-aecf-5f6ce16d2f3a"
 }</pre>
 
-A *Parser* is represented by the following JSON structure. Note that there are no required fields, all can be filled in automatically by the system, or be assigned some default values.
+A **Parser** is represented by the following JSON structure. Note that there are no required fields, all can be filled in automatically by the system, or be assigned some default values.
 The fields id and resource_id  are handled internally by the system and are read-only.
 <pre>{
         "id":3,
