@@ -1,6 +1,6 @@
 Upon receipt of a HTTP POST to the resource, or a periodic poll, each of the
 resource's parser are applied to the whole data payload. The parsed data is then
-added to the data stream given by _stream\_id_.
+added to the data stream given by *stream_id*.
 
 The parsing system provide two methods to interpret values from a resource's
 pull/push data payload. First and most straight-forward is JSON parsing, where
