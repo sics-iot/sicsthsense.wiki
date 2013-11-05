@@ -1,4 +1,4 @@
-A *User* is represented by the following JSON structure. Note that the only required field is _username_, all the r
+A **User** is represented by the following JSON structure. Note that the only required field is _username_, all the r
 est can be filled in automatically by the system, or be assigned some default values.
 The fields id, creationDate and lastLogin are handled internally by the system and are read-only.
 
