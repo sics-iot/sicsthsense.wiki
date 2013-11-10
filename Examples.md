@@ -1,5 +1,5 @@
 ## Register a user
-
+`curl -X POST -H "Content-Type: application/json" -d '{"username": "alice", "email":"alice@wonderland.com"}' http://localhost:8080/users`
 
 ## Register a new resource for the user
 
