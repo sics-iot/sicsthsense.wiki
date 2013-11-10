@@ -11,7 +11,7 @@ A new resource can then be registered for polling and/or posting:
  http://localhost:8080/users/USERID</pre>
 This will return the RESOURCEID of the new resource.
 
-## Post a data
+## Post some data
 Post a JSON data file and have the resource automatically create corresponding parsers and output streams.
 <pre>curl -XPOST -H "Content-Type: application/json" 
  -d '{"temperature": 20.1, "humidity": 10}' http://localhost:8080/users/USERID/resources/data</pre>
