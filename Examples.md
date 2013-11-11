@@ -19,6 +19,9 @@ Post a JSON data file and have the resource automatically create corresponding p
 <pre>$ curl -X POST -H "Content-Type: application/json" \
  -d '{"temperature": 20.1, "humidity": 10}' http://HOST:8080/users/USERID/resources/RESOURCEID/data</pre>
 
+This will create a parser for each JSON primitive in the first POST to the resource, and corresponding output stream. One of each for */temperature* and one of each for the */humidity*. If you would like to only parse and store a single JSON primitive, then it is best to manually create your parsers and streams. Note: once a resource has been interacted with, auto-creation of parsers/streams will not work.
+
+
 Alternatively a stream can be posted to directly, without being interpreted by any parsers. This will require the use of some [[simple formatting]] for the JSON data file.
 <pre>$ curl -X POST -H "Content-Type: application/json" \
  -d '{"value": 20.1, "time": 10}' http://HOST:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/data</pre>
