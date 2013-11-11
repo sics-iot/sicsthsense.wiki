@@ -20,11 +20,10 @@ Post a JSON data file and have the resource automatically create corresponding p
 
 Alternatively a stream can be posted to directly, without being interpreted by any parsers. This will require the use of some [[simple formatting]] for the JSON data file.
 <pre>$ curl -XPOST -H "Content-Type: application/json" \
- -d '{"value": 20.1, "time": 10}' http://localhost:8080/users/USERID/resources/RESOURCEID/streams/STREAMID</pre>
+ -d '{"value": 20.1, "time": 10}' http://localhost:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/data</pre>
 
-
-To make the posting process more efficient, a stream can be posted to by using websockets:
-`http://localhost:8080/users/USERID/resources/data`
+To make the posting process more efficient, a stream can be posted to using [atmosphere](https://github.com/Atmosphere/atmosphere) [websockets](http://en.wikipedia.org/wiki/WebSocket) just send the JSON to the corresponding url:
+`http://localhost:8080/users/USERID/resources//RESOURCEID/streams/STREAMID/ws`
 
 ## Retrieve data
 <pre>$ curl http://localhost:8080/users/1/resources/1/streams/1/data</pre>
