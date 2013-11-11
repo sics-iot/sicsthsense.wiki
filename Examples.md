@@ -16,11 +16,11 @@ This will return the RESOURCEID of the new resource.
 
 ## Post some data
 Post a JSON data file and have the resource automatically create corresponding parsers and output streams.
-<pre>$ curl -XPOST -H "Content-Type: application/json" \
+<pre>$ curl -X POST -H "Content-Type: application/json" \
  -d '{"temperature": 20.1, "humidity": 10}' http://HOST:8080/users/USERID/resources/RESOURCEID/data</pre>
 
 Alternatively a stream can be posted to directly, without being interpreted by any parsers. This will require the use of some [[simple formatting]] for the JSON data file.
-<pre>$ curl -XPOST -H "Content-Type: application/json" \
+<pre>$ curl -X POST -H "Content-Type: application/json" \
  -d '{"value": 20.1, "time": 10}' http://HOST:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/data</pre>
 
 To make the posting process more efficient, a stream can be posted to using [atmosphere](https://github.com/Atmosphere/atmosphere) [websockets](http://en.wikipedia.org/wiki/WebSocket) just send the JSON to the corresponding url:
