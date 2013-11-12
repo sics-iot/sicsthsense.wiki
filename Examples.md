@@ -11,7 +11,7 @@ This will return the USERID of the new user.
 A new resource can then be registered for polling and/or posting:
 <pre>$ curl -X POST -H "Content-Type: application/json" \
  -d '{"label": "resourceLabel", "polling_url":"http://datasource.com/test.json", "polling_period":100}' \
- http://HOST:8080/users/USERID</pre>
+ http://HOST:8080/users/USERID/resources</pre>
 This will return the RESOURCEID of the new resource. The SicsthSense engine will then proceed to poll the URL every *polling_period* seconds.
 
 ## Post some data
