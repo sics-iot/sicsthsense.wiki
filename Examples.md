@@ -28,6 +28,9 @@ Alternatively a stream can be posted to directly, without being interpreted by a
 
 To make the posting process more efficient, a stream can be posted to using [atmosphere](https://github.com/Atmosphere/atmosphere) [websockets](http://en.wikipedia.org/wiki/WebSocket) just send the JSON to the corresponding url:
 `http://HOST:8080/users/USERID/resources//RESOURCEID/streams/STREAMID/ws`
+Multiple JSON datapoints can be sent through a persistent websocket, saving on resources and simplifying the posting process. 
 
 ## Retrieve data
 <pre>$ curl http://HOST:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/data</pre>
+
+If a websocket is opened to the URL `$ curl http://HOST:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/ws`, then the connection will stay open, delivering each JSON data point in real time. This avoid polling and gives immediate access to new data.
