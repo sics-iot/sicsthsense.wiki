@@ -33,4 +33,4 @@ Multiple JSON datapoints can be sent through a persistent websocket, saving on r
 ## Retrieve data
 <pre>$ curl http://HOST:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/data</pre>
 
-If a websocket is opened to the URL `$ curl http://HOST:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/ws`, then the connection will stay open, delivering each JSON data point in real time. This avoid polling and gives immediate access to new data.
+If a websocket is opened to the URL `http://HOST:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/ws`, then the connection will stay open, delivering each JSON data point in real time. This avoid polling and gives immediate access to new data.
