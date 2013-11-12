@@ -28,7 +28,7 @@ The fields *id*, *creationDate* and *lastLogin* are handled internally by the sy
 }</pre>
 
 ## Resource
-## Resource
+
 A **Resource** is represented by the following JSON structure. Note that the only required field is *label*, all the rest can be filled in automatically by the system, or be assigned some default values.
 Also, if you would like the resource to automatically poll a remote URL, the *polling_url* must be set to a valid HTTP URL, and the *polling_period* to a positive non-zero integer representing the period of polling in seconds.
 The fields *id*, *owner_id*, *parent_id*, *last_polled* and *last_posted* are handled internally by the system and are read-only.
@@ -90,10 +90,8 @@ The fields *id* and *resource_id*  are handled internally by the system and are 
 ## Data
 
 Actual data payloads can be represented through any format, though the preferred one is JSON. Any type of JSON primitive value can be consumed by Resources, depending on how the parsers are configured. If Streams are being directly interacted with, the format needs to be slightly more strict. It needs to contain *value* and can optionally contain a *timestamp* value.
-<pre>
-{
+<pre>{
   "value": 2.5,
   "timestamp": 1384249393
-}
-</pre>
+}</pre>
 
