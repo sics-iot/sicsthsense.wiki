@@ -1,3 +1,5 @@
+This page gives examples of the JSON representation for the many different entities in the SicsthSense system. The JSON is how the system describes these entities, and will be returned on GETs, they can then be modified and POSTed back to the system.
+
 ## User
 
 A **User** is represented by the following JSON structure. Note that the only required field is _username_, all the rest can be filled in automatically by the system, or be assigned some default values.
