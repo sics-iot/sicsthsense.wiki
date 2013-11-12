@@ -1,5 +1,5 @@
 This page lists some simple ways to interact with the SicsthSense system via command line (such as with [cURL](http://curl.haxx.se/)). This behaviour can be very easily implemented in the programming language of your choice.
-Examples just use HOST as placeholder for the hostname of the service you are using (probably either sense.sics.se or localhost if you are running your own copy).
+Examples just use **HOST** as placeholder for the hostname of the service you are using (probably either sense.sics.se or localhost if you are running your own copy). Variables are represented by all caps, e.g. USERID and RESOURCEID, they should be replaced with the class unique identifiers.
 
 ## Register a user
 <pre>$ curl -X POST -H "Content-Type: application/json" \
