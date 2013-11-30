@@ -35,7 +35,7 @@ Datapoints can be retrieved by simple get to the following URL:
 <pre>$ curl http://HOST:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/data</pre>
 Which will return a JSON representation of the last 100 datapoints.
 
-# Specific data request
+### Specific data request
 It is possible to request variable amounts of data points by using the query parameter *limit*. For example, to only get the last 10 data points, get the following:
 <pre>$ curl http://HOST:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/data?limit=10</pre>
 
