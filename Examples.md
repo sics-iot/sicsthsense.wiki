@@ -39,7 +39,7 @@ Which will return a JSON representation of the last 100 datapoints.
 It is possible to request variable amounts of data points by using the query parameter *limit*. For example, to only get the last 10 data points, get the following:
 <pre>$ curl http://HOST:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/data?limit=10</pre>
 
-All data since a given time can also be requested using the query parameter *from*. The supplied value should be a time in seconds since the beginning of 1970:
+All data since a given time can also be requested using the query parameter *from*. The supplied value should be a time in seconds since the beginning of [1970](http://en.wikipedia.org/wiki/Unix_time):
 <pre>$ curl http://HOST:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/data?from=1385763270458</pre>
 
 The query parameter *until* can also be supplied to constrain the time period:
