@@ -31,6 +31,21 @@ To make the posting process more efficient, a stream can be posted to using [atm
 Multiple JSON datapoints can be sent through a persistent websocket, saving on resources and simplifying the posting process. 
 
 ## Retrieve data
+Datapoints can be retrieved by simple get to the following URL:
 <pre>$ curl http://HOST:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/data</pre>
+Which will return a JSON representation of the last 100 datapoints.
 
+# Specific data request
+It is possible to request variable amounts of data points by using the query parameter *limit*. For example, to only get the last 10 data points, get the following:
+<pre>$ curl http://HOST:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/data?limit=10</pre>
+
+All data since a given time can also be requested using the query parameter *from*. The supplied value should be a time in seconds since the beginning of 1970:
+<pre>$ curl http://HOST:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/data?from=1385763270458</pre>
+
+The query parameter *until* can also be supplied to constrain the time period:
+<pre>$ curl http://HOST:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/data?from=1385763000000&until=1385764000000</pre>
+
+If both *limit* and *from/until* parameters are given, the limit option will take precedence.
+
+## Websocket
 If a websocket is opened to the URL `http://HOST:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/ws`, then the connection will stay open, delivering each JSON data point in real time. This avoid polling and gives immediate access to new data.
