@@ -56,7 +56,7 @@ or individual resources by appending their resource ID:
 `http://HOSTNAME:8080/users/1/resources/999`
 
 A new resource can be added by POSTing a JSON representation of a resource to the URL: `http://HOSTNAME:8080/users/1/resources`, whereas they can be deleted by performing an HTTP DELETE request to their relevant URL: `http://HOSTNAME:8080/users/1/resources/999`
-It is possible to modify the representation stored on the server by PUTing a new JSON representation of that resource. Alternatively a new resource may be created by POSTing a JSON representation of the new resource. We have a page explicit [[Examples]].
+It is possible to modify the representation stored on the server by PUTing a new JSON representation of that resource. Alternatively a new resource may be created by POSTing a JSON representation of the new resource. We have a page of explicit [[Examples]].
 
 Resources contain **Parsers** that make sense of data and output **Streams** of data points. The parsers can simply be a JSON field path, allowing a given JSON field to be parsed as a datapoint from the incoming data and then stored in SicsthSense. Details of the parsing behaviour can be found at [[Parsing data]].
 
