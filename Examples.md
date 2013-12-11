@@ -48,9 +48,9 @@ The query parameter *until* can also be supplied to constrain the time period:
 If both *limit* and *from/until* parameters are given, the limit option will take precedence.
 
 ## Authentication
-Data is not public by default, so users must provide credentials when accessing non-public data. Any configuration requires people to provide their user token. The token is a randomly generated string available in the user profile. Simply appending it as a query parameter to the URL when making a request will identify you as being that user.
+Data is not public by default, so users must provide credentials when accessing non-public data. Any configuration requires people to provide their user token. The user's *token* is a randomly generated string available in the user profile. Simply appending it as a query parameter to the URL when making a request will identify you as being that user.
 <pre>$ curl http://HOST:8080/users/USERID/resources/RESOURCEID?token=XXXXX</pre>
-Accessing or posting data to the system requires the secret_key of that resource/stream 
+Accessing or posting *data* to the system requires the *secret_key* of that resource/stream 
 <pre>$ curl http://HOST:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/data?secret_key=XXXXX</pre>
 
 ## Websocket
