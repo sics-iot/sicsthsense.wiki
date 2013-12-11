@@ -62,4 +62,4 @@ Resources contain **Parsers** that make sense of data and output **Streams** of 
 
 Data enters the system via SicsthSense receiving a **POST** or by it performing a **Poll**. Poll events can be scheduled by configuring the Resource. Simply specify the fields **polling_url** and **polling_period**, SicsthSense will then perform an HTTP GET on that _url_ every _period_ seconds.
 
-Data is not public by default, so users must provide credentials when accessing non-public data. Any configuration requires people to provide their user key `http://URL?token=XXXXX`. Accessing or posting data to the system requires the secret_key of that resource/stream `http://URL?secret_key=XXXXX`. Further details can be found in the [[Examples]] page.
+Data is not public by default, so users must provide credentials when accessing non-public data. Any configuration requires people to provide their user token `http://URL?token=XXXXX`. Accessing or posting data to the system requires the secret_key of that resource/stream `http://URL?secret_key=XXXXX`. Further details can be found in the [[Examples]] page.
