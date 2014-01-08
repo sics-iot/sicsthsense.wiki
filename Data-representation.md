@@ -1,4 +1,5 @@
 This page gives examples of the JSON representation for the many different entities in the SicsthSense system. The JSON is how the system describes these entities, and will be returned on GETs, they can then be modified and POSTed back to the system.
+The standard representation format is JSON, but CSV can be requested as described below.
 
 ## User
 
@@ -97,3 +98,8 @@ Actual data payloads can be represented through any format, though the preferred
   "timestamp": 1384249393
 }</pre>
 
+## Alternative format
+If you would like data streams to be sent in CSV format, then simple append the following to the GET URL:
+**format=csv**
+For instance requesting the URL:
+`http://HOST/users/1/resources/1/streams/1/data?token=KEY&limit=2&format=csv`
