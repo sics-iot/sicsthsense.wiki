@@ -1,7 +1,11 @@
 Welcome to the SicsthSense Wiki!
 ----
 
-This contains introductory documentation on running your own instance of the **SicsthSense Engine**. The Engine is the code for running a server to store IoT sensor data. Here you can find details on how to [[install|Install-SicsthSense]], [[interact with|Examples]] and modify the code of SicsthSense.
+This page contains introductory documentation on running your own instance of the **SicsthSense Engine**. 
+
+For users of the SicsthSense system there is a [[tutorial]].
+
+The Engine is the code for running a server to store IoT sensor data. Here you can find details on how to [[install|Install-SicsthSense]], [[interact with|Examples]] and modify the code of SicsthSense.
 The code is all released under the [Modified BSD License](http://en.wikipedia.org/wiki/BSD_licenses#3-clause_license_.28.22Revised_BSD_License.22.2C_.22New_BSD_License.22.2C_or_.22Modified_BSD_License.22.29), so feel free to fork and modify.
 If you would simply like to use our publicly available instance of SicsthSense at *http://sense.sics.se* or *http://presense.sics.se*, then please look at the [[examples of interactions|Examples]].
 
