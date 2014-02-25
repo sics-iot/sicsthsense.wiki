@@ -24,7 +24,7 @@ This will create a parser for each JSON primitive in the first POST to the resou
 
 Alternatively a stream can be posted to directly, without being interpreted by any parsers. This will require the use of some [[simple formatting]] for the JSON data file.
 <pre>$ curl -X POST -H "Content-Type: application/json" \
- -d '{"value": 20.1, "time": 10}' http://HOST:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/data</pre>
+ -d '{"value": 20.1, "timestamp": 10}' http://HOST:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/data</pre>
 
 If the time is not specified, then SicsthSense will attach a timestamp itself. We store dates as milliseconds since the start of 1970 (similar to Unixtime).
 
