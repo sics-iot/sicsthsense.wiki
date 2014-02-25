@@ -26,7 +26,7 @@ Alternatively a stream can be posted to directly, without being interpreted by a
 <pre>$ curl -X POST -H "Content-Type: application/json" \
  -d '{"value": 20.1, "timestamp": 10}' http://HOST:8080/users/USERID/resources/RESOURCEID/streams/STREAMID/data</pre>
 
-If the time is not specified, then SicsthSense will attach a timestamp itself. We store dates as milliseconds since the start of 1970 (similar to Unixtime).
+If the timestamp is not specified, then SicsthSense will attach a timestamp itself. We store dates as milliseconds since the start of 1970 UTC (similar to Unixtime).
 
 To make the posting process more efficient, a stream can be posted to using [atmosphere](https://github.com/Atmosphere/atmosphere) [websockets](http://en.wikipedia.org/wiki/WebSocket) just send the JSON to the corresponding url:
 `http://HOST:8080/users/USERID/resources//RESOURCEID/streams/STREAMID/ws`
