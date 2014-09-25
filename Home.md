@@ -9,7 +9,7 @@ This Github repository contains the code for the SicsthSense web interface and t
 The code is all released under the [Modified BSD License](http://en.wikipedia.org/wiki/BSD_licenses#3-clause_license_.28.22Revised_BSD_License.22.2C_.22New_BSD_License.22.2C_or_.22Modified_BSD_License.22.29), so feel free to fork and modify.
 If you would simply like to use our publicly available instance of SicsthSense at *http://sense.sics.se* or *http://presense.sics.se*, then please look at the [[examples of interactions|Examples]].
 
-Quick Start
+Running your own instance
 --
 Download the code:
 
