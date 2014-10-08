@@ -1,4 +1,4 @@
-Welcome to the SicsthSense Wiki!
+This Wiki is *deprecated*
 ----
 
 This page contains introductory documentation on running your own instance of the **SicsthSense Engine**. 
