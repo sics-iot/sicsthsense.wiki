@@ -7,5 +7,7 @@ The current predefined functions are:
 * max
 
 To register a stream that is populated by a function, simply POST a new stream representation to SicsthSense in the following format:
+
 `{"function": "median", "antecedents": ["1", "2"]}`
+
 This should be POST'd to an URL of an already defined Resource in the form: `http://HOST/users/X/resources/X/streams`
