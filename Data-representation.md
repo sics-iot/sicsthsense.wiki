@@ -76,7 +76,7 @@ The fields *id*, *owner_id* and *resource_id* are handled internally by the syst
 ## Parser
 
 A **Parser** is represented by the following JSON structure. Note that there are no required fields, all can be filled in automatically by the system, or be assigned some default values.
-The fields *id* and *resource_id*  are handled internally by the system and are read-only.
+The fields *id* and *resource_id*  are handled internally by the system and are read-only. The new definition should be POSTed to http://HOST/users/_/resources/_/parsers*.
 <pre>{
         "id":3,
         "resource_id":13,
