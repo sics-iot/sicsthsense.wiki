@@ -1,5 +1,9 @@
-This Wiki is *deprecated*
+# This Wiki is *deprecated*
 ----
+
+Please see http://docs.sense.sics.se
+
+
 
 This page contains introductory documentation on running your own instance of the **SicsthSense Engine**. 
 
