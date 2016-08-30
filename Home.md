@@ -1,7 +1,4 @@
-# This Wiki is *deprecated*
-----
-
-Please see http://docs.sense.sics.se
+# Please see http://docs.sense.sics.se
 
 
 
